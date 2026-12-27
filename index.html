@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="浮光逐梦《今天一定不挂科》Android 版隐私政策。查看本地存档、系统权限、TapPlay 服务和删除数据的说明。">
+<meta name="description" content="浮光逐梦《今天一定不挂科》Android 版隐私政策。查看 1.1.0 的 TapTap 登录、实名认证、防沉迷、本地存档和撤回授权说明，另附 1.0.0 离线版说明。">
 <meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#133939">
 <title>《今天一定不挂科》隐私政策 · 浮光逐梦</title>
@@ -40,14 +40,27 @@ footer .wrap{border-top:1px solid #c6d9d3;padding:1.3rem 0 2.2rem;display:flex;j
 <path d="M27 35Q28 41 35 48" stroke="#ffd16c" stroke-width="2.6"/><path d="M12 15L25 32M20 11L26 31M42 13L29 32M46 20L31 32" stroke="#d59539" stroke-width="1.25" stroke-linecap="round"/></svg>
 今天一定不挂科</div>
 <h1>隐私政策</h1>
-<div class="meta"><span>开发与运营方　浮光逐梦</span><span>Android 版 1.0.0</span></div>
-<div class="meta"><span>更新日期　2026 年 12 月 17 日</span><span>生效日期　2026 年 12 月 17 日</span></div>
+<div class="meta"><span>开发与运营方　浮光逐梦</span><span>Android 1.1.0 与 1.0.0</span></div>
+<div class="meta"><span>更新日期　2026 年 12 月 27 日</span><span>各版本的生效时间见下文</span></div>
 </div></header>
 <div class="wrap">
-<nav aria-label="本页目录"><a href="#local">本地存档</a><a href="#platform">平台服务</a><a href="#manage">查看与删除</a><a href="#children">未成年人</a><a href="#contact">联系我们</a></nav>
+<nav aria-label="本页目录"><a href="#login">登录与防沉迷</a><a href="#offline">旧版说明</a><a href="#local">本地存档</a><a href="#platform">平台服务</a><a href="#manage">查看与删除</a><a href="#children">未成年人</a><a href="#contact">联系我们</a></nav>
 <main>
 <p>浮光逐梦开发并运营《今天一定不挂科》。本政策适用于我们提供的 Android 游戏程序（包名 <bdi>org.ginkgo406.semester</bdi>）。</p>
-<p><strong>游戏本体可以离线运行，无需注册游戏账号。</strong>你写给毕业那天的信、角色昵称和游戏进度保存在游戏运行环境中。游戏本体不会把这些内容发送给我们，也没有开发者提供的云存档。</p>
+<p>请按标题页显示的版本阅读。<strong>1.1.0 需要联网登录和认证，1.0.0 可离线游玩。</strong>两个版本的角色昵称、毕业信和游戏进度均保存在游戏运行环境中，不作为登录或认证参数发送。我们没有提供云存档。</p>
+<section id="login"><h2>Android 1.1.0 · 登录、实名认证与防沉迷</h2>
+<p>本节于 2026 年 12 月 27 日更新，自你首次使用该版本起适用。在进入页可以先阅读本政策及 <a href="https://developer.taptap.cn/docs/sdk/start/agreement/">《TapSDK 隐私政策》</a>。选择「同意并使用 TapTap 登录」后，游戏才会初始化易玩（上海）网络科技有限公司提供的 TapSDK 4.11.3，在中国区使用登录和合规认证服务。</p>
+<ul>
+<li><strong>登录。</strong>游戏请求 TapTap 基础信息授权，并将授权返回的本游戏账号标识 OpenID 交给合规认证模块，用来确认当前账号的游玩资格。SDK 可能在设备中缓存登录状态。</li>
+<li><strong>实名认证。</strong>TapTap 可能请你在其界面确认使用已有实名信息，或完成身份核验。<strong>真实姓名、身份证号码等属于敏感个人信息，请先阅读服务方的授权说明。</strong>游戏不自行索取或保存证件信息，也不主动查询年龄段。</li>
+<li><strong>防沉迷。</strong>服务方可根据账号实名状态、游戏时段和游玩时长等判断能否游玩。游戏根据认证结果允许进入、暂停或结束游玩。返回前台可能需要再次核验。不同意、取消、认证失败或处于限制状态时不能进入或继续游戏。</li>
+<li><strong>设备和权限。</strong>安装包声明联网及查看网络状态权限。为登录、认证、兼容性、安全校验和故障排查，SDK 可处理系统版本、设备型号、CPU、内存、Android ID、网络类型和连接状态。相关信息的保存期限、共享情况和权利行使方式请参阅上方服务方政策。</li>
+</ul>
+<p><strong>如何撤回。</strong>你可以在进入页选择「不同意并退出」。已经授权的用户可以在 TapTap 账号授权管理中撤销授权或联系平台客服。撤回不影响此前已完成的处理。清除应用数据可删除本机登录缓存和进度，不会自动注销 TapTap 账号或删除平台记录。</p>
+</section>
+<section id="offline"><h2>Android 1.0.0 · 离线版说明</h2>
+<p>本节沿用 2026 年 12 月 17 日生效的说明。此版本的游戏本体无需注册账号，可离线运行，未集成上述登录和合规认证模块，不申请联网权限，不通过游戏本体收集设备标识符，未接入用户行为分析组件。通过平台游玩时另见下方平台服务说明。</p>
+</section>
 <section id="local"><h2>游戏会保存什么</h2>
 <ul>
 <li><strong>角色昵称和信件。</strong>昵称用于剧情称呼，信件用于毕业时回看。你可以使用默认昵称和虚构内容。请勿填写真实姓名、身份证号、联系方式或他人的隐私信息。</li>
@@ -57,8 +70,8 @@ footer .wrap{border-top:1px solid #c6d9d3;padding:1.3rem 0 2.2rem;display:flex;j
 <p>游戏使用应用专属存储，并保留本地备份以恢复异常中断的存档。存档通常会保留到你覆盖记录或清除数据时。覆盖后，上一份进度可能仍在本地备份中。</p>
 </section>
 <section><h2>权限、共享与安全</h2>
-<p>本版本的游戏安装包没有申请联网、定位、相机、麦克风或通讯录等系统权限。游戏没有广告、支付或用户行为分析组件，不会把输入的文字发送给生成式 AI 服务。</p>
-<p>我们不通过游戏本体收集设备标识符、建立玩家画像，也不向其他机构共享、出售、转让或公开你的本地存档。请妥善保管设备，尤其是在共用设备或向他人分享游戏截图时。</p>
+<p>上述两个版本均不申请定位、相机、麦克风或通讯录权限。游戏没有广告或支付功能，不会把输入的文字发送给生成式 AI 服务。</p>
+<p>本地存档按设备保存，切换 TapTap 账号不会自动隔离存档。我们不向其他机构共享、出售、转让或公开你的本地存档。请妥善保管设备，尤其是在共用设备或向他人分享游戏截图时。</p>
 </section>
 <section id="platform"><h2>通过 TapPlay 或其他平台游玩</h2>
 <p>如果你使用 TapTap 下载游戏或通过 TapPlay 免安装游玩，平台可能为账号登录、实名认证、防沉迷或提供运行环境处理相关信息。具体项目、保存期限及管理方式请查看平台在相应服务中展示的隐私政策和授权提示。游戏本体不会要求你输入身份证号码。</p>
@@ -73,7 +86,7 @@ footer .wrap{border-top:1px solid #c6d9d3;padding:1.3rem 0 2.2rem;display:flex;j
 <p><strong>清除数据将一并删除当前安装环境中的进度、备份和纪念册，开发者无法代为恢复。</strong>若使用 TapPlay 或系统备份，请另行在对应服务中管理副本，或联系该服务的客服。</p>
 </section>
 <section id="children"><h2>未成年人隐私保护</h2>
-<p>未成年人请在监护人指导下阅读本政策并使用游戏。未满十四周岁的用户，请与监护人一起阅读并在取得监护人同意后使用。我们不要求儿童在游戏内提交真实身份信息。监护人可以协助检查、清除本地记录，或通过下方渠道联系我们。</p>
+<p>未成年人请在监护人指导下阅读本政策并使用游戏。未满十四周岁的用户，请与监护人一起阅读并在取得监护人同意后使用。未满十四周岁未成年人的个人信息属于敏感个人信息。请监护人陪同阅读服务方的身份核验说明，并在要求时提供监护人同意。监护人可以协助检查、清除本地记录，或通过下方渠道联系我们。</p>
 </section>
 <section id="contact"><h2>联系我们</h2>
 <p>如需咨询、反馈或行使个人信息相关权利，请在 TapTap 搜索《今天一定不挂科》，通过游戏社区向开发者「浮光逐梦」反馈，并注明“隐私问题”。请勿在公开区域填写身份证号、电话、真实姓名等隐私信息。涉及平台账号或实名信息的问题，请通过平台客服渠道处理。</p>
